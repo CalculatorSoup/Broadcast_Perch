@@ -118,6 +118,11 @@ namespace BroadcastPerch.Content
             {
                 R2API.StageRegistration.RegisterSceneDefToNormalProgression(treetopSceneDef);
             }
+            else
+            {
+                // bazaar seers pick from every scene def with a matching stage order, even if it isn't registered
+                treetopSceneDef.filterOutOfBazaar = true;
+            }
 
             if (BroadcastPerch.enableSimulacrum.Value && BroadcastPerch.stage1Simulacrum.Value)
             {
